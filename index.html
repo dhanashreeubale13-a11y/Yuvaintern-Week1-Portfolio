@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanashree | My Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #263858;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #18233d;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            background: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #263858;
+        }
+
+        img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+        }
+
+        .projects {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #e8edf5;
+            padding: 15px;
+            flex: 1;
+            min-width: 180px;
+            border-radius: 8px;
+        }
+
+        input, textarea {
+            display: block;
+            width: 95%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #263858;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #18233d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Dhanashree Ubale</h1>
+        <p>Computer Science Engineering Student</p>
+        <p>Aspiring Software Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img
+                src="photo.png"
+                alt="Dhanashree portfolio profile placeholder">
+
+            <p>
+                Hello! I am Dhanashree Ubale, a Computer Science
+                Engineering student interested in programming
+                and web development. I enjoy learning new
+                technologies and developing creative projects.
+                My goal is to become a skilled software developer.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C Programming</li>
+                <li>C++ Programming</li>
+                <li>Python Basics</li>
+                <li>Data Structures</li>
+                <li>Git and GitHub</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="projects">
+
+                <article class="card">
+                    <h3>PixieAI Chatbot</h3>
+                    <p>A friendly AI chatbot website
+                    with an interactive interface.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Student Grade Management</h3>
+                    <p>A C++ project to manage student
+                    records and calculate grades.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Cancer Classification</h3>
+                    <p>A beginner machine learning project
+                    for classifying breast cancer data.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name"
+                name="name" placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                name="email" placeholder="Enter your email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"
+                rows="5" placeholder="Write your message"
+                required></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Dhanashree Ubale | My Portfolio</p>
+    </footer>
+
+</body>
+</html>
